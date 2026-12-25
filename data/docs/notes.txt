@@ -1,0 +1,8 @@
+Release notes for Foo CLI.
+
+Version 2.3.0 added the export command.
+Version 2.3.1 fixed a crash when the config file was missing.
+Version 2.4.0 dropped support for Python 3.9.
+
+The export command writes CSV files to the output directory.
+Use --format json to export JSON instead of CSV.
